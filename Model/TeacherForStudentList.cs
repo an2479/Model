@@ -8,7 +8,7 @@ namespace Model
 {
     public class TeacherForStudentList : List<TeacherForStudent>
     {
-        public TeacherForStudentList() { }
+        public TeacherForStudentList() {      }
         public TeacherForStudentList(IEnumerable<TeacherForStudent> list) : base(list) { }
         public TeacherForStudentList(IEnumerable<BaseEntity> list) : base(list.Cast<TeacherForStudent>().ToList()) { }
     }
